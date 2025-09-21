@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OS Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>OS Dashboard</h1>
+    <button id="themeToggle">Toggle Dark/Light</button>
+  </header>
+  
+  <main>
+    <section id="stats">
+      <div>CPU: <span id="cpu">0%</span></div>
+      <canvas id="cpuChart"></canvas>
+
+      <div>RAM: <span id="ram">0%</span></div>
+      <canvas id="ramChart"></canvas>
+
+      <div>Battery: <span id="battery">0%</span></div>
+
+      <div>SSD Info: <ul id="ssdList"></ul></div>
+
+      <div>GPU Info: <ul id="gpuList"></ul></div>
+    </section>
+
+    <section id="processes">
+      <h2>Top 5 Processes</h2>
+      <ul id="topProcesses"></ul>
+    </section>
+
+    <section id="logs">
+      <h2>Logs (Last 50)</h2>
+      <textarea id="logArea" readonly></textarea>
+    </section>
+  </main>
+</body>
+</html>
+
